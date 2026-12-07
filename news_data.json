@@ -1,5 +1,18 @@
 [
   {
+    "category": "サンプルカテゴリ",
+    "title": "ニュースデータが入力されていません",
+    "url": "https://example.com",
+    "importance": "C",
+    "summary": [
+      "【事実】配属初日の新人が提示したニュースデータが空の状態です。",
+      "【ドコモの狙い/課題】データがないため、現状のドコモのマーケティング課題や競合動向を把握できていません。",
+      "【CAからの提案の切り口】まずは直近のドコモのプレスリリースや業界ニュースを入力してもらい、ABEMAのターゲティング広告やdポイントを掛け合わせたリテールメディア提案の壁打ちから始めます。"
+    ],
+    "date": "2026-12-07 11:55",
+    "id": "ttps%3A//example.com"
+  },
+  {
     "category": "SNS・縦型動画トレンド",
     "title": "リンクタイズHDによるUtakataグループ化に伴うSNSマーケティング強化",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HUlVEMjJjbVlYQXhHQ1E2Q3NDYUpuQ0l6OFN0Q1Bhd1UxS1Y4MnlxNUNZdUlJWXJBSGNzbE81aG93N1FpNER4QXNJN1BrRHJOQlY0dzdRQ2VGdWZDSDRWTEl4ZmJheUVjT3c?oc=5",
@@ -3885,18 +3898,5 @@
     ],
     "date": "2026-10-26 00:06",
     "id": "docomo-5gsa-b2b-2024"
-  },
-  {
-    "category": "通信/端末",
-    "title": "ドコモ、Android折りたたみスマホの新モデルを独占先行販売、新規層獲得へ",
-    "url": "https://example.com/docomo-foldable-smartphone-2024",
-    "importance": "A",
-    "summary": [
-      "【事実】ドコモが、最新のAndroid折りたたみスマートフォンを国内で独占的に先行販売することを発表し、予約キャンペーンを開始しました。",
-      "【ドコモの狙い/課題】高付加価値端末の独占販売により、ガジェット好きやトレンドに敏感な層を惹きつけ、新規契約や機種変更を促進したい狙いです。高価格帯端末であるため、その魅力や購入メリットを明確に伝え、予約段階から需要を喚起する必要があります。",
-      "【★CAからの提案の切り口】製品の革新性や利用シーンを視覚的に魅力的に伝える【YouTube/TikTokでのインフルエンサーマーケティング】を提案。人気テック系YouTuberやTikTokerと連携し、製品レビューや実際に使ってみた動画を制作。また、dポイントデータを活用し、過去に高価格帯スマホや最新ガジェットに興味を示したユーザーに限定した【パーソナライズ広告】で予約促進を図ります。"
-    ],
-    "date": "2026-10-26 00:06",
-    "id": "able-smartphone-2024"
   }
 ]
